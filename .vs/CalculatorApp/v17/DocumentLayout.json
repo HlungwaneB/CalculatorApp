@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\models\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:models\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\models\\calc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:models\\calc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\controllers\\calculatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:controllers\\calculatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\calculator\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\calculator\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\calculator\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\calculator\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\calculator\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\calculator\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\calculator\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\calculator\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\calculator\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\calculator\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\infrastructure\\verifyfunctionsattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:infrastructure\\verifyfunctionsattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\wwwroot\\css\\stylesheet.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:wwwroot\\css\\stylesheet.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|c:\\users\\benny\\onedrive - central university of technology free state\\pictures\\screenshots\\calculatorapp1\\calculatorapp1\\calculatorapp2\\calculatorapp2\\calculatorapp\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06C8A531-4DB7-4189-979D-58CF119C0B6C}|CalculatorApp.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:21:38.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Models\\Repository.cs",
+              "RelativeDocumentMoniker": "Models\\Repository.cs",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Models\\Repository.cs",
+              "RelativeToolTip": "Models\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:26:16.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Calculator\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Calculator\\Index.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Calculator\\Index.cshtml",
+              "RelativeToolTip": "Views\\Calculator\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:38:35.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CalculatorController.cs",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Controllers\\CalculatorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CalculatorController.cs",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Controllers\\CalculatorController.cs",
+              "RelativeToolTip": "Controllers\\CalculatorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:24:20.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Calculator\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Calculator\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Calculator\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Calculator\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:44:07.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Calculator\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Calculator\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Calculator\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Calculator\\Edit.cshtml",
+              "ViewState": "AgIAABYAAABAAAAAAMAtwA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:42:25.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calc.cs",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Models\\Calc.cs",
+              "RelativeDocumentMoniker": "Models\\Calc.cs",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Models\\Calc.cs",
+              "RelativeToolTip": "Models\\Calc.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwBYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:25:53.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:27:45.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Calculator\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Calculator\\Details.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Calculator\\Details.cshtml",
+              "RelativeToolTip": "Views\\Calculator\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:39:33.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VerifyFunctionsAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Infrastructure\\VerifyFunctionsAttribute.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\VerifyFunctionsAttribute.cs",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Infrastructure\\VerifyFunctionsAttribute.cs",
+              "RelativeToolTip": "Infrastructure\\VerifyFunctionsAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:30:35.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Calculator\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Calculator\\Create.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Calculator\\Create.cshtml",
+              "RelativeToolTip": "Views\\Calculator\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAYmZmZmYEwA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:41:04.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:29:37.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StyleSheet.css",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\wwwroot\\css\\StyleSheet.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\StyleSheet.css",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\wwwroot\\css\\StyleSheet.css",
+              "RelativeToolTip": "wwwroot\\css\\StyleSheet.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-07T10:29:32.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T10:24:07.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:28:28.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:29:56.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:28:55.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:28:34.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:28:33.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\benny\\OneDrive - Central University of Technology Free State\\Pictures\\Screenshots\\CalculatorApp1\\CalculatorApp1\\CalculatorApp2\\CalculatorApp2\\CalculatorApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T11:28:30.511Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
